@@ -1,0 +1,4 @@
+# Accepted vulnerabilities: one CVE ID per line.
+# Every entry needs a comment above it: why it does not affect us, and a review date.
+# Example:
+# CVE-2026-XXXXX: only in a CLI tool the app never runs. Review: 2027-01-31
