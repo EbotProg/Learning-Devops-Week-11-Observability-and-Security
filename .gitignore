@@ -1,5 +1,3 @@
+*-secrets.yaml
+*-scan.txt
 .terraform/
-*.tfstate
-*.tfstate.*
-.terraform.lock.hcl
-terraform.tfvars

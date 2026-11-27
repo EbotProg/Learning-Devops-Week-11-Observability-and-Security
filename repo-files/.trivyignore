@@ -1,0 +1,12 @@
+# Accepted vulnerabilities: one CVE ID per line.
+# Every entry needs a comment above it: why it does not affect us, and a review date.
+
+# @graphql-tools/utils 11.2.2 (transitive dependency of parse-server).
+# Fixed only in 12.x, a MAJOR version that parse-server does not support yet, so an
+# override could break it. Not exploitable here: the backend (src/index.ts) mounts
+# only parseServer.app at /parse; ParseGraphQLServer is never created, so no
+# GraphQL endpoint exists to send malicious queries to.
+# Action: re-check when parse-server releases a version using @graphql-tools/utils 12.
+# Owner: Ebot. Review: 2027-01-31
+CVE-2026-104852
+CVE-2026-114604
